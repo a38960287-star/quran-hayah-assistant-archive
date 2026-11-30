@@ -46,102 +46,102 @@
 <symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5L3 7.5zM3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></symbol>
 <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M8 4h11v13a3 3 0 0 1-3 3H6a3 3 0 0 0 3-3V4zM8 4a3 3 0 0 0-3 3v1h3M11 8h5M11 12h5"/></symbol>
 <symbol id="i-beads" viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.6"/><circle cx="18" cy="8" r="1.6"/><circle cx="19" cy="15" r="1.6"/><circle cx="14" cy="20" r="1.6"/><circle cx="7" cy="19" r="1.6"/><circle cx="4" cy="12" r="1.6"/><circle cx="7" cy="6" r="1.6"/></symbol>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+</defs></svg>
+<header class="hd"><div class="wrap in">
+<button class="ib burger" id="burger" type="button" aria-label="أقسام الموقع"><svg class="ic"><use href="#i-menu"/></svg></button>
+<a class="logo" href="#home" aria-label="القرآن حياة — الرئيسية"><svg class="ic"><use href="#i-mosque"/></svg><span><b>القرآن حياة</b><small>نور في قلبك .. وهداية في دربك</small></span></a>
+<nav class="main" aria-label="التنقل الرئيسي"><a href="#home" data-v="home">الرئيسية</a><a href="#quran" data-v="quran">القرآن</a><a href="#recite" data-v="recite">التلاوات</a><a href="#videos" data-v="videos">الفيديوهات</a><a href="#library" data-v="library">المكتبة</a><a href="#adhkar" data-v="adhkar">الأذكار</a><a href="#prayer" data-v="prayer">المواقيت</a><a href="#history" data-v="history">التاريخ</a></nav>
+<div class="acts"><a class="ib" href="#search" aria-label="بحث"><svg class="ic"><use href="#i-search"/></svg></a><a class="ib" href="https://www.youtube.com/@eltareekelaallah1" target="_blank" rel="noopener" aria-label="قناة اليوتيوب"><svg class="ic"><use href="#i-youtube"/></svg></a><button class="ib hide-m" data-theme-btn type="button" aria-label="تبديل المظهر"></button></div>
+</div></header>
+<main id="main"><noscript><p class="note">يحتاج هذا الموقع إلى تفعيل JavaScript ليعمل.</p></noscript>
+<section class="view" id="home" data-t="الرئيسية">
+<div class="hero2"><div class="wrap">
+<h1 class="htitle">القرآن حياة</h1><p class="htag">نور في قلبك .. وهداية في دربك</p><div class="oline">◈ ❖ ◈</div>
+<div class="vframe"><p class="q">﴿ إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ ﴾</p><small>[الإسراء: 9]</small></div>
+<a class="btn big" id="startBtn" href="#quran"><svg class="ic"><use href="#i-book"/></svg>ابدأ رحلتك مع القرآن</a>
+</div></div>
+<div class="stats"><div class="wrap sgrid">
+<div class="sc"><span class="ico"><svg class="ic"><use href="#i-star"/></svg></span><div><small>مفضلاتك</small><b id="sFav">0 عنصر</b></div></div>
+<div class="sc"><span class="ico"><svg class="ic"><use href="#i-flame"/></svg></span><div><small>سجلك اليومي</small><b id="sStreak">1 يوم متتالي</b></div></div>
+<div class="sc"><span class="ico"><svg class="ic"><use href="#i-head"/></svg></span><div style="min-width:0"><small>استمع مؤخرًا</small><b id="sRecent">لم تستمع بعد</b></div></div>
+<div class="sc"><span class="ico"><svg class="ic"><use href="#i-mosque"/></svg></span><div><small>مواقيت الصلاة</small><b id="sPrayer">جارٍ التحميل…</b></div></div>
+</div></div>
+<div class="wrap pad">
+<h2 class="st">أقسام الموقع</h2><div class="secgrid" id="secGrid"></div>
+<div class="virtue orn" style="margin-top:34px"><h2>من فضائل القرآن الكريم</h2><p>قال رسول الله ﷺ:</p><p class="q vq">« خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ »</p><small>رواه البخاري</small></div>
+<h2 class="st">اليوم</h2>
+<div class="widgets">
+<div class="wd"><h3>آية اليوم</h3><p class="q dt" id="dText">﴿ وَمَا كَانَ رَبُّكَ نَسِيًّا ﴾</p><small id="dLabel">[مريم: 64]</small><div class="wa"><span id="dFav"></span><button class="btn sm" id="dShare" type="button"><svg class="ic"><use href="#i-share"/></svg>مشاركة</button><button class="btn out sm" id="dOpen" type="button">في المصحف</button></div></div>
+<div class="wd"><h3>حديث اليوم</h3><p class="q dt" id="hdText"></p><small id="hdSrc"></small><div class="wa"><span id="hdFav"></span><button class="btn sm" id="hdShare" type="button"><svg class="ic"><use href="#i-share"/></svg>مشاركة</button></div></div>
+<div class="wd"><h3>أذكار اليوم</h3><small id="zdH"></small><p class="q dt" id="zdText"></p><div class="wa"><button class="btn sm" id="zdGo" type="button">افتح الأذكار</button></div></div>
+</div>
+<h2 class="st">أحدث الفيديوهات</h2><p class="note" id="vLNote"></p><div class="hscroll" id="hVideos"></div><div class="center" style="margin-top:12px"><a class="btn out sm" href="#videos">كل الفيديوهات</a></div>
+<h2 class="st">تلاواتك الأخيرة</h2><div id="hRecent"></div>
+<h2 class="st">كتب إسلامية مميزة</h2><div class="hscroll" id="hBooks"></div><div class="center" style="margin-top:12px"><a class="btn out sm" href="#library">المكتبة الإسلامية</a></div>
+</div></section>
+<section class="view" id="quran" data-t="القرآن الكريم" hidden>
+<div class="band orn"><h1>القرآن الكريم</h1><p>اقرأ واستمع وتدبّر</p></div>
+<div class="wrap pad">
+<div class="mbar">
+<div class="tabs" id="qModes" role="tablist"><button class="tab" role="tab" data-m="surah" aria-selected="true">السور</button><button class="tab" role="tab" data-m="juz" aria-selected="false">الأجزاء</button><button class="tab" role="tab" data-m="page" aria-selected="false">الصفحات</button><button class="tab" role="tab" data-m="find" aria-selected="false">بحث</button></div>
+<div class="mrow" id="qb-surah"><select id="surahSel" aria-label="السورة"><option>جارٍ التحميل…</option></select></div>
+<div class="mrow" id="qb-juz" hidden><select id="juzSel" aria-label="الجزء"></select></div>
+<div class="mrow" id="qb-page" hidden><input id="pageIn" type="number" min="1" max="604" inputmode="numeric" placeholder="رقم الصفحة ١–٦٠٤" aria-label="رقم الصفحة"><button class="btn sm" id="pageGo" type="button">اذهب</button></div>
+<div id="qb-find" hidden><div class="mrow"><input id="qfIn" placeholder="كلمة من الآية (بدون تشكيل)" aria-label="بحث في القرآن"><button class="btn sm" id="qfGo" type="button">بحث</button></div><div id="qfRes"></div></div>
+<details class="mset"><summary>إعدادات القراءة والتلاوة</summary>
+<div class="mrow"><select id="recSel" aria-label="القارئ"></select><select id="aSpd" aria-label="سرعة التشغيل"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select><select id="trSel" aria-label="ترجمة معاني القرآن"></select></div>
+<div class="mrow"><button class="ib" id="fMinus" type="button" aria-label="تصغير الخط">أ−</button><button class="ib" id="fPlus" type="button" aria-label="تكبير الخط">أ+</button><button class="tg" id="aAuto" type="button" aria-pressed="true">الانتقال التلقائي للتالي</button></div></details>
+<div class="mrow tr"><button class="ib" id="sPrev" type="button" aria-label="السابق (سورة/جزء/صفحة)"><svg class="ic"><use href="#i-next"/></svg></button><button class="ib" id="aPrev" type="button" aria-label="الآية السابقة">›</button><button class="ib big" id="aPlay" type="button" aria-label="تشغيل"><svg class="ic"><use href="#i-play"/></svg></button><button class="ib" id="aNext" type="button" aria-label="الآية التالية">‹</button><button class="ib" id="sNext" type="button" aria-label="التالي (سورة/جزء/صفحة)"><svg class="ic"><use href="#i-prev"/></svg></button><button class="ib" id="aRep" type="button" aria-pressed="false" aria-label="تكرار الآية"><svg class="ic"><use href="#i-reset"/></svg></button></div>
+<div class="mrow"><input class="aprog" id="aProg" type="range" min="0" max="1000" value="0" aria-label="التقدم"><span class="atime" id="aTime">آية — / —</span><svg class="ic" style="color:#e6c453"><use href="#i-vol"/></svg><input id="aVol" type="range" min="0" max="100" value="100" aria-label="مستوى الصوت" style="width:84px"></div>
+</div>
+<p class="note" id="mMsg" role="status">اضغط على أي آية لتبدأ التلاوة منها، واضغطها مجددًا للإيقاف المؤقت. زر ⋯ أو الضغط المطوّل: نسخ ومشاركة وتفسير ومفضلة وعلامة.</p>
+<div class="mwrap"><article class="mpage orn" id="mPage" aria-live="polite"><p class="note">جارٍ تحميل السورة…</p></article>
+<aside class="side"><h3>العلامات</h3><button class="btn sm" id="mAdd" type="button"><svg class="ic"><use href="#i-mark"/></svg>إضافة علامة</button><div id="mMarks"></div><p class="note" style="text-align:start">النص: رواية حفص عن عاصم عبر alquran.cloud، والصوت عبر cdn.islamic.network.</p></aside></div>
+<audio id="au" preload="none"></audio>
+</div>
+</section>
+<section class="view" id="recite" data-t="التلاوات" hidden>
+<div class="band orn"><h1>التلاوات</h1><p>أصوات القراء — مكتبة mp3quran.net</p></div>
+<div class="wrap pad">
+<div id="rList"><div class="sbox" style="max-width:480px;margin:0 auto 12px"><svg class="ic"><use href="#i-search"/></svg><input id="rSearch" type="search" placeholder="ابحث عن قارئ…" aria-label="ابحث عن قارئ"></div>
+<div class="tabs scroll" id="rChips" style="margin-bottom:8px"></div><p class="note" id="rMsg"></p><div class="rgrid" id="rGrid"></div><div class="center" style="margin-top:14px"><button class="btn out" id="rMore" type="button" hidden>عرض المزيد</button></div></div>
+<div id="rDetail" hidden><button class="btn out sm" id="rBack" type="button">← كل القراء</button><h2 class="st" id="rdName"></h2><div class="center"><select id="rMos" aria-label="المصحف أو الرواية" class="sel"></select></div><p class="note" id="rdInfo"></p><div class="sgrid3" id="rSur"></div></div>
+</div>
+</section>
+<section class="view" id="prayer" data-t="مواقيت الصلاة" hidden>
+  <div class="band orn"><h1>مواقيت الصلاة</h1><p>في جميع أنحاء العالم</p></div>
+  <div class="wrap pad">
+    <div class="ploc">
+      <span class="pl"><svg class="ic"><use href="#i-pin"/></svg><span id="pLabel">القاهرة، مصر</span></span>
+      <form id="pForm" autocomplete="off"><div class="psb"><input id="pCity" placeholder="ابحث عن مدينة أو دولة (عربي أو English)" aria-label="ابحث عن مدينة أو دولة" aria-autocomplete="list" aria-controls="pSug"><ul class="sug" id="pSug" role="listbox" hidden></ul></div><button class="btn sm" type="submit">بحث</button></form>
+      <button class="btn out sm" id="pGeo" type="button"><svg class="ic"><use href="#i-pin"/></svg>موقعي</button>
+    </div>
+    <p class="note" id="pHij"></p><p class="note" id="pGreg"></p>
+    <p class="note qb"><span class="qa" id="qArrow" aria-hidden="true">↑</span><span id="qTxt"></span></p>
+    <p class="note" id="pMsg" role="status"></p><p class="note"><label>طريقة الحساب: <select id="pMethSel" aria-label="طريقة حساب المواقيت"></select></label></p><p class="note" id="pMeth"></p>
+    <div class="pnext"><small>الصلاة القادمة</small><h2 id="pnName">—</h2><div class="cd" id="pnCd">--:--:--</div><p class="note" id="pnAt" style="color:#cfe0d6"></p></div>
+    <div class="pgrid" id="pGrid"></div>
+  </div>
+</section>
+<section class="view" id="qibla" data-t="اتجاه القبلة" hidden>
+<div class="band orn"><h1>اتجاه القبلة</h1><p>بوصلة القبلة من موقعك</p></div>
+<div class="wrap pad">
+<div class="cbox" id="qbBox"><p class="note" id="qbPlace"></p><div class="cmp"><div class="dial" id="qbDial"><span class="n">ش</span><span class="e">ق</span><span class="s">ج</span><span class="w">غ</span></div><div class="needle" id="qbNeedle"><b>القبلة</b><i>▲</i></div></div>
+<h2 class="qang" id="qbAngle"></h2><button class="btn" id="qbBtn" type="button"><svg class="ic"><use href="#i-compass"/></svg>تفعيل البوصلة</button><p class="note" id="qbMsg" role="status">الزاوية محسوبة من موقعك المختار في «مواقيت الصلاة» باتجاه الكعبة (21.4225، 39.8262). غيّر المدينة من صفحة المواقيت.</p><a class="btn out sm" href="#prayer">تغيير الموقع</a></div>
+</div>
+</section>
+<section class="view" id="adhkar" data-t="الأذكار والأدعية" hidden>
+<div class="band orn"><h1>الأذكار والأدعية</h1><p>ارتباط القلب وطمأنينته</p></div>
+<div class="wrap pad">
+<div class="tabs scroll" id="azTabs" role="tablist"></div><div class="azbox" id="azBox"></div><p class="note">النصوص مأخوذة من «حصن المسلم» ومن كتب السنة، وآيات القرآن تُجلب من مصدر المصحف نفسه. راجع المصادر المذكورة تحت كل ذكر.</p>
+</div>
+</section>
+<section class="view" id="library" data-t="المكتبة الإسلامية" hidden>
+<div class="band orn"><h1>المكتبة الإسلامية</h1><p>كتب مختارة من أمهات الكتب</p></div>
+<div class="wrap pad">
+<div class="sbox" style="max-width:480px;margin:0 auto 12px"><svg class="ic"><use href="#i-search"/></svg><input id="bSearch" type="search" placeholder="ابحث بعنوان الكتاب أو المؤلف…" aria-label="بحث في المكتبة"></div><div class="tabs scroll" id="bTabs" style="margin-bottom:14px"></div><p class="note" id="bEmpty" hidden>لا توجد كتب مطابقة.</p><div class="bgrid" id="bGrid"></div><p class="note">الموقع لا يستضيف نصوص الكتب ولا يحمّلها؛ يعرض بطاقات تعريفية. «اقرأ» يفتح التفسير داخل الموقع أو مجموعات الحديث على sunnah.com، و«ابحث عن نسخة» يفتح بحثًا في archive.org، والتحميل خاضع لحقوق كل نسخة.</p>
+</div>
+</section>
 <section class="view" id="videos" data-t="الفيديوهات" hidden>
 <div class="band orn"><h1>الفيديوهات</h1><p>تلاوات ودروس ومقاطع مختارة</p></div>
 <div class="wrap pad">
